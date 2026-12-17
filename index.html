@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scoreboard">
+  <div>Игрок: <span id="player-score">0</span></div>
+  <div>Компьютер: <span id="computer-score">0</span></div>
+</div>
+<p class="rounds">Сыграно раундов: <span id="round-count">0</span></p>
+
+<div class="choices">
+  <button class="choice-btn" data-choice="rock">🪨 Камень</button>
+  <button class="choice-btn" data-choice="scissors">✂️ Ножницы</button>
+  <button class="choice-btn" data-choice="paper">📄 Бумага</button>
+</div>
+
+<div class="info">
+  <p id="player-choice">Твой выбор: —</p>
+  <p id="computer-choice">Выбор компьютера: —</p>
+  <p id="result" class="result"></p>
+</div>
+
+<button id="restart-btn" class="restart-btn">Начать заново</button>
+
+<div class="history-section">
+  <h2>История игры</h2>
+  <ul id="history-list"></ul>
+</div>
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
+
+
